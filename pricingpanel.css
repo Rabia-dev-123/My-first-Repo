@@ -1,0 +1,112 @@
+html {
+  box-sizing: border-box;
+  font-family: 'Open Sans', sans-serif;
+}
+body{
+    background-color: #60a9ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.panel{
+   background-color: white;
+  border-radius: 10px;
+  padding: 15px 25px;
+  width: 100%;
+  max-width: 960px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  text-transform: uppercase;
+}
+.panelimage
+{
+   margin-bottom: 25px;
+   max-width:100%;
+}
+h2{
+    color: RGB(136, 136, 136);
+    font-size: 16px;
+    /* font-family: "Open Sans" sans-serif ; */
+    font-weight: 600;
+    /* margin: 50px 0 25px  !important; */
+    /* align-items: center; */
+    text-align: center;
+
+}
+.features{
+    margin: 50px 0 25px;
+    color: #60A9FF;
+}
+li{
+    list-style: none;
+}
+.featureitem{
+    font-size: 12px;
+    font-weight: 400;
+    padding: 15px 0;
+    border-top: 1px solid #e1f1ff;
+    text-align: center;
+}
+.featureitem2{
+    font-size: 12px;
+    font-weight: 400;
+    padding: 15px 0;
+    border-top: 1px solid #e1f1ff;
+    border-bottom: 1px solid #e1f1ff;
+    text-align: center;
+}
+span{
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    color: RGB(1, 111, 249) ;
+    display: block;
+      
+}
+
+.panal1button{
+ padding: 15px 35px;
+ border: 1px solid #60A9FF;
+ border: 1px solid #9dd1ff;
+  border-radius: 10px;
+  color: #348efe;
+  display: inline-block;
+  padding: 15px 35px;
+  text-decoration: none;
+  margin: 25px 0;
+  transition: background-color 200ms ease-in-out;
+}
+.panal2button{
+  border: 1px solid #9dd1ff;
+  border-radius: 10px;
+  color: white;
+  display: inline-block;
+  padding: 15px 35px;
+  text-decoration: none;
+  margin: 25px 0;
+  transition: background-color 200ms ease-in-out;
+  background-color: #48aaff;
+}
+.panal2button:hover, .panal2button:focus{
+background-color: #269aff;
+color: white
+}
+.panal1button:hover, .panal1button:focus {
+  background-color: #e1f1ff;
+}
+
+@media (min-width: 900px) {
+    .panal1 {
+        border-bottom: none;
+        border-right: 1px solid #e1f1ff;
+        padding: 25px 50px;
+    }
+    .panel{
+        flex-direction: row;
+    }
+     .panel1:last-child {
+    border-right: none;
+  }
+}
